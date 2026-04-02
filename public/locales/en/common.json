@@ -1,0 +1,74 @@
+{
+  "common": {
+    "getStarted": "Get Started Free",
+    "watchDemo": "Watch Demo",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us"
+  },
+  "nav": {
+    "home": "Home",
+    "product": "Product",
+    "pricing": "Pricing",
+    "about": "About",
+    "impact": "Impact",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "AI That Grows With Your Farm",
+    "subtitle": "Empowering African farmers with cutting-edge AI technology for smarter farming, better yields, and sustainable growth.",
+    "farmersServed": "Farmers Served",
+    "cropsAnalyzed": "Crops Analyzed",
+    "countries": "Countries",
+    "accuracy": "Accuracy Rate"
+  },
+  "features": {
+    "title": "Transform Your Farm with AI",
+    "disease": {
+      "title": "AI Crop Disease Detection",
+      "desc": "Identify diseases instantly with 98% accuracy using computer vision"
+    },
+    "weather": {
+      "title": "Weather & Planting Advisory",
+      "desc": "Get hyper-local forecasts and optimal planting recommendations"
+    },
+    "market": {
+      "title": "Farm-to-Market Platform",
+      "desc": "Connect directly with buyers and get fair prices for your harvest"
+    },
+    "credit": {
+      "title": "AI Credit Scoring",
+      "desc": "Access financing based on your farm data, not just credit history"
+    }
+  },
+  "testimonials": {
+    "title": "Trusted by Farmers Across Africa"
+  },
+  "cta": {
+    "title": "Ready to Transform Your Farm?",
+    "subtitle": "Join thousands of farmers already using Imbuto Digital"
+  },
+  "footer": {
+    "newsletter": "Subscribe to our newsletter",
+    "email": "Enter your email",
+    "subscribe": "Subscribe",
+    "tagline": "AI-powered agriculture for Africa",
+    "rights": "All rights reserved"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about Imbuto Digital",
+    "contact": "Contact us",
+    "stillQuestions": "Still have questions?",
+    "getInTouch": "Get in Touch"
+  },
+  "seeInAction": {
+    "title": "See Imbuto Digital in Action",
+    "subtitle": "Experience the power of AI-driven agriculture through interactive demos",
+    "watchDemo": "Watch Demo",
+    "startTrial": "Start Free Trial",
+    "scheduleDemo": "Schedule Demo",
+    "ready": "Ready to Transform Your Farm?",
+    "join": "Join thousands of farmers already using Imbuto Digital"
+  }
+}

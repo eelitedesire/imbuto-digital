@@ -1,0 +1,16 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Leaf shape -->
+  <path d="M256 50C200 50 150 100 150 200C150 300 200 400 256 450C312 400 362 300 362 200C362 100 312 50 256 50Z" fill="#0D3B2E"/>
+  <path d="M256 50C220 50 190 80 190 150C190 220 220 280 256 320C292 280 322 220 322 150C322 80 292 50 256 50Z" fill="#2ECC71"/>
+  
+  <!-- Circuit lines -->
+  <circle cx="256" cy="150" r="8" fill="#0066FF"/>
+  <circle cx="220" cy="200" r="8" fill="#0066FF"/>
+  <circle cx="292" cy="200" r="8" fill="#0066FF"/>
+  <circle cx="256" cy="250" r="8" fill="#0066FF"/>
+  
+  <line x1="256" y1="150" x2="220" y2="200" stroke="#0066FF" stroke-width="3"/>
+  <line x1="256" y1="150" x2="292" y2="200" stroke="#0066FF" stroke-width="3"/>
+  <line x1="220" y1="200" x2="256" y2="250" stroke="#0066FF" stroke-width="3"/>
+  <line x1="292" y1="200" x2="256" y2="250" stroke="#0066FF" stroke-width="3"/>
+</svg>

@@ -1,0 +1,74 @@
+{
+  "common": {
+    "getStarted": "Anza Bure",
+    "watchDemo": "Tazama Demo",
+    "learnMore": "Jifunze Zaidi",
+    "contactUs": "Wasiliana Nasi"
+  },
+  "nav": {
+    "home": "Nyumbani",
+    "product": "Bidhaa",
+    "pricing": "Bei",
+    "about": "Kuhusu",
+    "impact": "Athari",
+    "blog": "Blog",
+    "contact": "Wasiliana"
+  },
+  "hero": {
+    "title": "AI Inayokua Na Shamba Lako",
+    "subtitle": "Kuwapa wakulima wa Afrika nguvu kupitia teknolojia ya AI ya kisasa kwa kilimo cha akili, mavuno bora, na ukuaji endelevu.",
+    "farmersServed": "Wakulima Waliosaidiwa",
+    "cropsAnalyzed": "Mazao Yaliyochunguzwa",
+    "countries": "Nchi",
+    "accuracy": "Kiwango cha Usahihi"
+  },
+  "features": {
+    "title": "Badilisha Shamba Lako na AI",
+    "disease": {
+      "title": "Ugunduzi wa Magonjwa ya Mazao na AI",
+      "desc": "Tambua magonjwa mara moja na usahihi wa 98%"
+    },
+    "weather": {
+      "title": "Ushauri wa Hali ya Hewa na Kupanda",
+      "desc": "Pata utabiri wa hali ya hewa na mapendekezo bora ya kupanda"
+    },
+    "market": {
+      "title": "Jukwaa la Shamba-Soko",
+      "desc": "Unganisha moja kwa moja na wanunuzi na upate bei nzuri"
+    },
+    "credit": {
+      "title": "Ukadiriaji wa Mkopo na AI",
+      "desc": "Pata ufadhili kulingana na data ya shamba lako"
+    }
+  },
+  "testimonials": {
+    "title": "Inaaminiwa na Wakulima Kote Afrika"
+  },
+  "cta": {
+    "title": "Uko Tayari Kubadilisha Shamba Lako?",
+    "subtitle": "Jiunge na maelfu ya wakulima wanaotumia Imbuto Digital"
+  },
+  "footer": {
+    "newsletter": "Jiandikishe kwa jarida letu",
+    "email": "Weka barua pepe yako",
+    "subscribe": "Jiandikishe",
+    "tagline": "Kilimo kinachoendeshwa na AI kwa Afrika",
+    "rights": "Haki zote zimehifadhiwa"
+  },
+  "faq": {
+    "title": "Maswali Yanayoulizwa Mara Kwa Mara",
+    "subtitle": "Kila kitu unachohitaji kujua kuhusu Imbuto Digital",
+    "contact": "Wasiliana nasi",
+    "stillQuestions": "Bado una maswali?",
+    "getInTouch": "Wasiliana Nasi"
+  },
+  "seeInAction": {
+    "title": "Tazama Imbuto Digital Ikifanya Kazi",
+    "subtitle": "Jionee nguvu za kilimo kinachoendeshwa na AI",
+    "watchDemo": "Tazama Demo",
+    "startTrial": "Anza Bure",
+    "scheduleDemo": "Panga Demo",
+    "ready": "Uko Tayari Kubadilisha Shamba Lako?",
+    "join": "Jiunge na maelfu ya wakulima wanaotumia Imbuto Digital"
+  }
+}

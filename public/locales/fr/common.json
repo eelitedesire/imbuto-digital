@@ -1,0 +1,74 @@
+{
+  "common": {
+    "getStarted": "Commencer Gratuitement",
+    "watchDemo": "Voir la Démo",
+    "learnMore": "En Savoir Plus",
+    "contactUs": "Nous Contacter"
+  },
+  "nav": {
+    "home": "Accueil",
+    "product": "Produit",
+    "pricing": "Tarifs",
+    "about": "À Propos",
+    "impact": "Impact",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "L'IA Qui Grandit Avec Votre Ferme",
+    "subtitle": "Autonomiser les agriculteurs africains avec une technologie d'IA de pointe pour une agriculture plus intelligente, de meilleurs rendements et une croissance durable.",
+    "farmersServed": "Agriculteurs Servis",
+    "cropsAnalyzed": "Cultures Analysées",
+    "countries": "Pays",
+    "accuracy": "Taux de Précision"
+  },
+  "features": {
+    "title": "Transformez Votre Ferme avec l'IA",
+    "disease": {
+      "title": "Détection des Maladies par IA",
+      "desc": "Identifiez les maladies instantanément avec 98% de précision"
+    },
+    "weather": {
+      "title": "Conseils Météo et Plantation",
+      "desc": "Obtenez des prévisions hyper-locales et des recommandations optimales"
+    },
+    "market": {
+      "title": "Plateforme Ferme-Marché",
+      "desc": "Connectez-vous directement avec les acheteurs et obtenez des prix équitables"
+    },
+    "credit": {
+      "title": "Notation de Crédit par IA",
+      "desc": "Accédez au financement basé sur les données de votre ferme"
+    }
+  },
+  "testimonials": {
+    "title": "Approuvé par les Agriculteurs à Travers l'Afrique"
+  },
+  "cta": {
+    "title": "Prêt à Transformer Votre Ferme?",
+    "subtitle": "Rejoignez des milliers d'agriculteurs utilisant déjà Imbuto Digital"
+  },
+  "footer": {
+    "newsletter": "Abonnez-vous à notre newsletter",
+    "email": "Entrez votre email",
+    "subscribe": "S'abonner",
+    "tagline": "Agriculture alimentée par l'IA pour l'Afrique",
+    "rights": "Tous droits réservés"
+  },
+  "faq": {
+    "title": "Questions Fréquemment Posées",
+    "subtitle": "Tout ce que vous devez savoir sur Imbuto Digital",
+    "contact": "Nous contacter",
+    "stillQuestions": "Vous avez encore des questions?",
+    "getInTouch": "Contactez-nous"
+  },
+  "seeInAction": {
+    "title": "Voir Imbuto Digital en Action",
+    "subtitle": "Découvrez la puissance de l'agriculture pilotée par l'IA",
+    "watchDemo": "Voir la Démo",
+    "startTrial": "Commencer l'Essai Gratuit",
+    "scheduleDemo": "Planifier une Démo",
+    "ready": "Prêt à Transformer Votre Ferme?",
+    "join": "Rejoignez des milliers d'agriculteurs utilisant Imbuto Digital"
+  }
+}

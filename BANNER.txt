@@ -1,0 +1,86 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║   ██╗███╗   ███╗██████╗ ██╗   ██╗████████╗ ██████╗                         ║
+║   ██║████╗ ████║██╔══██╗██║   ██║╚══██╔══╝██╔═══██╗                        ║
+║   ██║██╔████╔██║██████╔╝██║   ██║   ██║   ██║   ██║                        ║
+║   ██║██║╚██╔╝██║██╔══██╗██║   ██║   ██║   ██║   ██║                        ║
+║   ██║██║ ╚═╝ ██║██████╔╝╚██████╔╝   ██║   ╚██████╔╝                        ║
+║   ╚═╝╚═╝     ╚═╝╚═════╝  ╚═════╝    ╚═╝    ╚═════╝                         ║
+║                                                                              ║
+║                    DIGITAL AGRITECH                                          ║
+║                                                                              ║
+║              🌱 AI That Grows With Your Farm 🌱                              ║
+║                                                                              ║
+╟──────────────────────────────────────────────────────────────────────────────╢
+║                                                                              ║
+║  🎨 ULTRA-PREMIUM ENTERPRISE WEBSITE                                         ║
+║                                                                              ║
+║  ✅ Next.js 14 + TypeScript                                                  ║
+║  ✅ Tailwind CSS + Framer Motion                                             ║
+║  ✅ Three.js 3D Graphics                                                     ║
+║  ✅ Multi-Language (EN, RW, FR, SW)                                          ║
+║  ✅ 7 Complete Pages                                                         ║
+║  ✅ 6 Premium Components                                                     ║
+║  ✅ Grafana/Vercel-Level Design                                              ║
+║  ✅ 90+ Lighthouse Score Target                                              ║
+║                                                                              ║
+╟──────────────────────────────────────────────────────────────────────────────╢
+║                                                                              ║
+║  🚀 QUICK START:                                                             ║
+║                                                                              ║
+║     1. npm install                                                           ║
+║     2. npm run dev                                                           ║
+║     3. Open http://localhost:3000                                            ║
+║                                                                              ║
+║  📚 DOCUMENTATION:                                                           ║
+║                                                                              ║
+║     • README.md - Full documentation                                         ║
+║     • GETTING_STARTED.md - Setup guide                                       ║
+║     • DEPLOYMENT.md - Deploy to Vercel                                       ║
+║     • FEATURES.md - Feature breakdown                                        ║
+║                                                                              ║
+║  🌍 LANGUAGES:                                                               ║
+║                                                                              ║
+║     🇬🇧 English   🇷🇼 Kinyarwanda   🇫🇷 Français   🇹🇿 Kiswahili            ║
+║                                                                              ║
+╟──────────────────────────────────────────────────────────────────────────────╢
+║                                                                              ║
+║  📊 PROJECT STATS:                                                           ║
+║                                                                              ║
+║     • 30+ Files Created                                                      ║
+║     • 3,500+ Lines of Code                                                   ║
+║     • 7 Pages                                                                ║
+║     • 6 Components                                                           ║
+║     • 4 Languages                                                            ║
+║     • 15+ Dependencies                                                       ║
+║                                                                              ║
+╟──────────────────────────────────────────────────────────────────────────────╢
+║                                                                              ║
+║  🎯 FEATURES:                                                                ║
+║                                                                              ║
+║     ✨ 3D Particle Hero Background                                           ║
+║     ✨ Smooth 60fps Animations                                               ║
+║     ✨ Glassmorphism Effects                                                 ║
+║     ✨ Instant Language Switching                                            ║
+║     ✨ Mobile-First Responsive                                               ║
+║     ✨ WhatsApp Integration                                                  ║
+║     ✨ Cookie Consent Banner                                                 ║
+║     ✨ SEO Optimized                                                         ║
+║                                                                              ║
+╟──────────────────────────────────────────────────────────────────────────────╢
+║                                                                              ║
+║  📧 CONTACT:                                                                 ║
+║                                                                              ║
+║     Email: hello@imbutodigital.rw                                            ║
+║     WhatsApp: +250 788 000 000                                               ║
+║     Location: Kigali, Rwanda 🇷🇼                                             ║
+║                                                                              ║
+╟──────────────────────────────────────────────────────────────────────────────╢
+║                                                                              ║
+║              Built with ❤️ in Kigali, Rwanda                                 ║
+║                                                                              ║
+║         Empowering African farmers with AI technology                        ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+

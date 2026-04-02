@@ -1,0 +1,74 @@
+{
+  "common": {
+    "getStarted": "Tangira Ubuntu",
+    "watchDemo": "Reba Demo",
+    "learnMore": "Menya Byinshi",
+    "contactUs": "Twandikire"
+  },
+  "nav": {
+    "home": "Ahabanza",
+    "product": "Ibicuruzwa",
+    "pricing": "Ibiciro",
+    "about": "Abo Turi",
+    "impact": "Ingaruka",
+    "blog": "Blog",
+    "contact": "Twandikire"
+  },
+  "hero": {
+    "title": "AI Ikura Hamwe n'Umurima Wawe",
+    "subtitle": "Guha abahinzi b'Abanyafurika imbaraga binyuze mu ikoranabuhanga rya AI kugira ngo bahinze neza, babone umusaruro mwiza, kandi bakure mu buryo burambye.",
+    "farmersServed": "Abahinzi Bafashijwe",
+    "cropsAnalyzed": "Ibihingwa Byasuzumwe",
+    "countries": "Ibihugu",
+    "accuracy": "Igipimo cy'Ukuri"
+  },
+  "features": {
+    "title": "Hindura Umurima Wawe ukoresheje AI",
+    "disease": {
+      "title": "Kumenya Indwara z'Ibihingwa na AI",
+      "desc": "Menya indwara ako kanya hamwe n'ukuri kwa 98% ukoresheje ikoranabuhanga"
+    },
+    "weather": {
+      "title": "Ibihe n'Inama zo Gutera",
+      "desc": "Bona ibihe byaho kandi uhabwe inama nziza zo gutera"
+    },
+    "market": {
+      "title": "Urubuga rwo Kugurisha",
+      "desc": "Huza n'abaguzi ukabona ibiciro byiza by'umusaruro wawe"
+    },
+    "credit": {
+      "title": "Gupima Inguzanyo na AI",
+      "desc": "Bona inkunga y'amafaranga ukurikije amakuru y'umurima wawe"
+    }
+  },
+  "testimonials": {
+    "title": "Byizewe n'Abahinzi muri Afrika Yose"
+  },
+  "cta": {
+    "title": "Witeguye Guhindura Umurima Wawe?",
+    "subtitle": "Jya ku bahinzi ibihumbi bakoresha Imbuto Digital"
+  },
+  "footer": {
+    "newsletter": "Iyandikishe kuri newsletter yacu",
+    "email": "Andika imeri yawe",
+    "subscribe": "Iyandikishe",
+    "tagline": "Ubuhinzi bufite AI muri Afrika",
+    "rights": "Uburenganzira bwose burarinzwe"
+  },
+  "faq": {
+    "title": "Ibibazo Bikunze Kubazwa",
+    "subtitle": "Ibyo ukeneye kumenya kuri Imbuto Digital",
+    "contact": "Twandikire",
+    "stillQuestions": "Ufite ibibazo?",
+    "getInTouch": "Twandikire"
+  },
+  "seeInAction": {
+    "title": "Reba Imbuto Digital Ikorera",
+    "subtitle": "Menya imbaraga za AI mu buhinzi",
+    "watchDemo": "Reba Demo",
+    "startTrial": "Tangira Ubuntu",
+    "scheduleDemo": "Tegura Demo",
+    "ready": "Witeguye Guhindura Umurima Wawe?",
+    "join": "Jya ku bahinzi ibihumbi bakoresha Imbuto Digital"
+  }
+}
